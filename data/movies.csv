@@ -1,0 +1,49 @@
+movie_id,title,year,genres,overview
+1,Inception,2010,Sci-Fi|Action|Thriller,dream thief enters dreams to plant idea subconscious heist layers reality
+2,Interstellar,2014,Sci-Fi|Drama|Adventure,astronauts travel wormhole space find new home humanity time gravity
+3,The Matrix,1999,Sci-Fi|Action,hacker discovers simulated reality machines rebellion chosen one
+4,Arrival,2016,Sci-Fi|Drama,linguist communicates alien visitors language time first contact
+5,Dune,2021,Sci-Fi|Adventure|Action,desert planet spice noble family war giant worms destiny
+6,Avatar,2009,Sci-Fi|Adventure|Action,marine alien planet Pandora forest tribe nature corporation
+7,Gravity,2013,Sci-Fi|Thriller|Drama,astronaut stranded orbit space station survival debris
+8,Ex Machina,2014,Sci-Fi|Drama|Thriller,programmer tests humanoid robot artificial intelligence manipulation
+9,The Dark Knight,2008,Action|Crime|Drama,batman joker Gotham chaos hero villain city
+10,Mad Max: Fury Road,2015,Action|Adventure|Sci-Fi,desert chase war rig rebels tyrant survival road
+11,John Wick,2014,Action|Thriller|Crime,assassin revenge dog hitmen underworld hotel
+12,Mission: Impossible - Fallout,2018,Action|Adventure|Thriller,spy mission nuclear weapons chase betrayal team
+13,Top Gun: Maverick,2022,Action|Drama,fighter pilot training jets mission mentor navy
+14,Gladiator,2000,Action|Drama|Adventure,roman general gladiator arena revenge emperor honour
+15,The Shawshank Redemption,1994,Drama|Crime,prison friendship hope banker escape freedom
+16,Forrest Gump,1994,Drama|Romance,kind man life journey history love innocence
+17,The Pursuit of Happyness,2006,Drama,father son homelessness stockbroker struggle hope
+18,Whiplash,2014,Drama|Music,drummer jazz teacher obsession perfection practice
+19,Parasite,2019,Drama|Thriller|Comedy,poor family rich house class secrets deception
+20,3 Idiots,2009,Comedy|Drama|Romance,engineering students friendship college pressure dreams India
+21,Dangal,2016,Drama|Sport,wrestler father daughters training gold medal India
+22,Superbad,2007,Comedy,teen friends party alcohol high school friendship
+23,The Hangover,2009,Comedy,friends Las Vegas bachelor party missing groom chaos
+24,Groundhog Day,1993,Comedy|Romance|Fantasy,man repeats same day time loop love change
+25,Deadpool,2016,Action|Comedy|Sci-Fi,mercenary mutant humour revenge superhero fourth wall
+26,Jumanji: Welcome to the Jungle,2017,Adventure|Comedy|Action,teens video game jungle avatars quest
+27,Titanic,1997,Romance|Drama,ship love rich poor iceberg tragedy ocean
+28,La La Land,2016,Romance|Drama|Music,actress jazz musician Los Angeles dreams love
+29,Pride and Prejudice,2005,Romance|Drama,Elizabeth Darcy class manners love England
+30,The Notebook,2004,Romance|Drama,young love separation letters old age memory
+31,Coco,2017,Animation|Family|Fantasy,boy music Land of Dead family memory guitar
+32,Spirited Away,2001,Animation|Fantasy|Family,girl bathhouse spirits parents pigs courage
+33,Toy Story,1995,Animation|Comedy|Family,toys cowboy spaceman friendship jealousy
+34,Inside Out,2015,Animation|Family|Comedy,emotions girl mind joy sadness growing up
+35,Spider-Man: Into the Spider-Verse,2018,Animation|Action|Adventure,Miles Morales multiverse spider heroes comic
+36,The Lion King,1994,Animation|Drama|Family,lion cub king uncle exile circle life
+37,Get Out,2017,Horror|Thriller|Mystery,man girlfriend family house hypnosis race secret
+38,A Quiet Place,2018,Horror|Thriller|Drama,family silence monsters hearing survival children
+39,The Conjuring,2013,Horror|Mystery|Thriller,paranormal investigators haunted house family demon
+40,It,2017,Horror|Drama,children clown sewer town fears friendship
+41,Se7en,1995,Crime|Mystery|Thriller,detectives serial killer seven deadly sins rain
+42,Knives Out,2019,Mystery|Comedy|Crime,detective wealthy family murder inheritance twists
+43,Gone Girl,2014,Thriller|Drama|Mystery,wife missing husband media marriage secrets
+44,Shutter Island,2010,Mystery|Thriller|Drama,marshal asylum island patient conspiracy memory
+45,Harry Potter and the Sorcerer's Stone,2001,Fantasy|Adventure|Family,boy wizard school magic friends stone
+46,The Lord of the Rings: The Fellowship of the Ring,2001,Fantasy|Adventure|Action,hobbit ring quest fellowship wizard dark lord
+47,Pan's Labyrinth,2006,Fantasy|Drama|War,girl faun labyrinth tasks war imagination
+48,Amelie,2001,Romance|Comedy|Drama,shy waitress Paris helps strangers whimsy love
